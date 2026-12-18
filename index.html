@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonathan Bracs — Practical AI &amp; Workflow Builds</title>
+  <meta name="description" content="Selected apps, workflow automations, and AI-assisted tools built by Jonathan Bracs — turning messy manual work into reliable, easy-to-use software.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%2338bdf8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Jonathan Bracs · Project Showcase</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#flagship">Flagship Builds</a>
+        <a href="#more-builds">More Projects</a>
+        <a href="#how-i-build">How I Build</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Newcastle &amp; Hunter, NSW · Operations Leader &amp; Practical AI Builder</span>
+          <h1>Turning messy manual workflows into reliable tools people actually enjoy using.</h1>
+          <p class="hero-lead">
+            With 15 years leading operations, training, and compliance in high-accountability teams, I use AI-assisted prototyping alongside traditional software engineering to take repetitive, error-prone work off people's plates—always backed by clear validation and simple onboarding.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#flagship">Explore Flagship Builds</a>
+            <a class="btn" href="#how-i-build">How I Work With AI</a>
+            <a class="btn" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary" aria-label="Builder highlights">
+          <h2>What These Builds Show</h2>
+          <div class="stat-list">
+            <div class="stat-item">
+              <strong>Real-world problems first</strong>
+              <span>From 35-minute paper calculations and rural Linux reliability to multi-broker CSV tax reconciliation.</span>
+            </div>
+            <div class="stat-item">
+              <strong>AI with hard guardrails</strong>
+              <span>Using LLMs to accelerate prototypes and explanations while keeping critical math and safety rules deterministic.</span>
+            </div>
+            <div class="stat-item">
+              <strong>Built for non-technical users</strong>
+              <span>Interactive tutorials, plain-English daily reports, and clean mobile/web interfaces teams actually adopt.</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="flagship">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Flagship Projects</h2>
+            <p class="section-sub">Click any screenshot to zoom, or switch tabs on multi-screen apps.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-pill is-active" type="button" data-filter="all">All (8)</button>
+            <button class="filter-pill" type="button" data-filter="ops">Operations &amp; Business</button>
+            <button class="filter-pill" type="button" data-filter="ai">AI &amp; Web Apps</button>
+            <button class="filter-pill" type="button" data-filter="iot">IoT &amp; Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+          <!-- 1. Aegis Tactical Planner -->
+          <article class="project-card" data-category="ops">
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag tag-accent">Operations &amp; Field Computing</span>
+                <span class="tag">Android · Kotlin / Compose</span>
+              </div>
+              <h3>Aegis Tactical Planner</h3>
+              <p class="project-summary">
+                An offline-first planning and live execution app that replaced paper charts, protractors, and manual lookup tables for multi-team field operations.
+              </p>
+
+              <div class="story-grid">
+                <div class="story-box">
+                  <span class="story-label">The Problem</span>
+                  <p>Manual plotting, firing-table lookups, and safety intersection checks took 20–35 minutes and were prone to fatigue and wrap-around arithmetic errors.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label green">What I Built &amp; Outcome</span>
+                  <p>Automated geodesic, ballistic interpolation, and safety-corridor math to deliver verified outputs in under 2 seconds—paired with a 12-step interactive tutorial and live Gantt timeline.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label warm">What I Learned</span>
+                  <p>AI prototyping made iterating fast, but every calculation had to be unit-tested and locked behind deterministic safety rules before teammates could trust it.</p>
+                </div>
+              </div>
+
+              <div class="tech-row">
+                <span class="tech-chip">Kotlin</span>
+                <span class="tech-chip">Jetpack Compose</span>
+                <span class="tech-chip">Room SQLite</span>
+                <span class="tech-chip">GeographicLib</span>
+                <span class="tech-chip">Offline-First</span>
+              </div>
+            </div>
+
+            <div class="project-media" data-media-group>
+              <div class="media-stage">
+                <div class="device-phone" data-screenshot-frame data-switchable="true">
+                  <img class="zoomable" data-main-img src="assets/screenshots/aegis-map.png" alt="Aegis Tactical Map showing satellite overlay, corridors, bearing lines, and target footprints">
+                  <div class="media-fallback">
+                    <div class="fallback-title">Aegis Tactical Planner</div>
+                    <div class="fallback-note">Expected: assets/screenshots/aegis-map.png</div>
+                  </div>
+                </div>
+                <div class="device-phone device-phone-secondary" data-screenshot-frame data-secondary-frame>
+                  <img class="zoomable" data-secondary-img alt="">
+                  <div class="media-fallback">
+                    <div class="fallback-title">GFC Satellite Correction</div>
+                    <div class="fallback-note">Expected: assets/screenshots/aegis-reticle 2.png</div>
+                  </div>
+                </div>
+              </div>
+              <div class="media-tabs" role="tablist" aria-label="Aegis screens">
+                <button class="media-tab is-active" type="button" data-mode="phone" data-src="assets/screenshots/aegis-map.png" data-caption="Tactical satellite map with corridors, targets, and bearing/safety lines">Tactical Map</button>
+                <button class="media-tab" type="button" data-mode="phone" data-src="assets/screenshots/aegis-outputs.png" data-caption="Verified Target Record Chart outputs calculated offline in under 2 seconds">Outputs</button>
+                <button class="media-tab" type="button" data-mode="landscape" data-src="assets/screenshots/aegis-schedule.png" data-caption="Multi-unit landscape Gantt timeline for live execution and timing">Live Schedule</button>
+                <button class="media-tab" type="button" data-mode="phone" data-src="assets/screenshots/aegis-reticle.png" data-src2="assets/screenshots/aegis-reticle 2.png" data-caption="Binocular Reticle digiscoping &amp; paired Satellite Map burst logging" data-caption2="GFC Satellite Map showing logged burst and cumulative gunline adjustment">Reticle &amp; Log</button>
+              </div>
+              <div class="media-caption" data-media-caption>Tactical satellite map with corridors, targets, and bearing/safety lines</div>
+            </div>
+          </article>
+
+          <!-- 2. BirdNET-Go & Nunderi Weather Station -->
+          <article class="project-card" data-category="iot ops">
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag tag-green">Edge IoT &amp; Self-Healing Ops</span>
+                <span class="tag">Raspberry Pi · Python · Bash · Chart.js</span>
+              </div>
+              <h3>BirdNET-Go &amp; Nunderi Weather Station</h3>
+              <p class="project-summary">
+                A remote acoustic bird-monitoring and weather station built for my dad on rural satellite internet—engineered to recover from dropouts by itself and email a plain-English daily report.
+              </p>
+
+              <div class="story-grid">
+                <div class="story-box">
+                  <span class="story-label">The Problem</span>
+                  <p>Remote Raspberry Pi setups on patchy rural internet quietly lose Wi-Fi, drop services, or overheat—leaving non-technical users stuck with a dead dashboard.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label green">What I Built &amp; Outcome</span>
+                  <p>Added a hardware GPIO LED watchdog that auto-restarts BirdNET-Go and NetworkManager (or reboots after 15 mins offline), an I2C BME280 weather logger with Zambretti forecasting + Chart.js UI, and daily SQLite species &amp; health email digests.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label warm">What I Learned</span>
+                  <p>For non-technical users, reliability is the UI—fallback sensor addresses (<code>0x77</code>/<code>0x76</code>), flock locks, and clear daily emails matter more than extra dashboard knobs.</p>
+                </div>
+              </div>
+
+              <div class="tech-row">
+                <span class="tech-chip">Linux Watchdog</span>
+                <span class="tech-chip">SQLite</span>
+                <span class="tech-chip">BME280 I2C</span>
+                <span class="tech-chip">Chart.js</span>
+                <span class="tech-chip">Automated Email Digest</span>
+              </div>
+            </div>
+
+            <div class="project-media" data-media-group>
+              <div class="media-stage">
+                <div class="device-browser" data-screenshot-frame>
+                  <div class="browser-chrome">
+                    <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                    <span class="chrome-url" data-url-label>nunderi.local / weather.html</span>
+                  </div>
+                  <div class="browser-body">
+                    <img class="zoomable" data-main-img src="assets/screenshots/birdnet-weather.png" alt="BirdNET-Go and Nunderi Weather Station live dashboard">
+                    <div class="media-fallback">
+                      <div class="fallback-title">BirdNET-Go + Weather Station Architecture</div>
+                      <div class="fallback-grid">
+                        <div class="fallback-tile">
+                          <strong>Self-Healing Watchdog</strong>
+                          <span>GPIO LED alerts, service restart, Wi-Fi &amp; sysrq recovery</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>BME280 + Zambretti</strong>
+                          <span>3-hour pressure delta trends &amp; Chart.js history</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>Daily SQLite Digest</strong>
+                          <span>24h bird counts, first-ever species, CPU &amp; ISP drops</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>One-Tap Integration</strong>
+                          <span>Floating Weather button embedded in BirdNET-Go</span>
+                        </div>
+                      </div>
+                      <div class="fallback-note">Drop fresh capture at: assets/screenshots/birdnet-weather.png</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="media-tabs" role="tablist" aria-label="BirdNET views">
+                <button class="media-tab is-active" type="button" data-mode="browser" data-url="nunderi.local / weather.html" data-src="assets/screenshots/birdnet-weather.png" data-caption="Live Chart.js weather dashboard linked directly from BirdNET-Go">Weather Dashboard</button>
+                <button class="media-tab" type="button" data-mode="browser" data-url="birdnet-go.local" data-src="assets/screenshots/birdnet-detections.png" data-caption="BirdNET-Go acoustic detections and daily species email summary">BirdNET &amp; Daily Report</button>
+              </div>
+              <div class="media-caption" data-media-caption>Live Chart.js weather dashboard linked directly from BirdNET-Go</div>
+            </div>
+          </article>
+
+          <!-- 3. PlayLine AI Chess Coach -->
+          <article class="project-card" data-category="ai">
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag tag-accent">Approachable AI UX</span>
+                <span class="tag">Next.js · TypeScript · LLM Coach</span>
+              </div>
+              <h3>PlayLine — AI Chess Coaching Studio</h3>
+              <p class="project-summary">
+                A calm web coaching app built to help complete beginners (&lt;400 Elo) build board vision, review real mistakes, and ask a grounded AI coach for plain-English guidance.
+              </p>
+
+              <div class="story-grid">
+                <div class="story-box">
+                  <span class="story-label">The Problem</span>
+                  <p>Traditional chess engines throw intimidating evaluation numbers at beginners, while raw AI chatbots hallucinate illegal moves or miss basic hanging pieces.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label green">What I Built &amp; Outcome</span>
+                  <p>Combined a local Web Worker engine and pre-move blunder guard with 3 graduated training-wheel modes, Chess.com game import, spaced-repetition drills, and an LLM coach grounded in verified board facts.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label warm">What I Learned</span>
+                  <p>AI works best when paired with deterministic logic: let code verify exact facts first, then let the LLM explain the "why" in human language.</p>
+                </div>
+              </div>
+
+              <div class="tech-row">
+                <span class="tech-chip">Next.js</span>
+                <span class="tech-chip">TypeScript</span>
+                <span class="tech-chip">Web Worker Engine</span>
+                <span class="tech-chip">Grounded LLM API</span>
+                <span class="tech-chip">35 Unit Tests</span>
+              </div>
+            </div>
+
+            <div class="project-media" data-media-group>
+              <div class="media-stage">
+                <div class="device-browser" data-screenshot-frame>
+                  <div class="browser-chrome">
+                    <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                    <span class="chrome-url" data-url-label>playline.local / Guided Coach</span>
+                  </div>
+                  <div class="browser-body">
+                    <img class="zoomable" data-main-img src="assets/screenshots/playline-home.png" alt="PlayLine Guided Coach interface with interactive board and AI coach drawer">
+                    <div class="media-fallback">
+                      <div class="fallback-title">PlayLine Coaching Studio</div>
+                      <div class="fallback-grid">
+                        <div class="fallback-tile">
+                          <strong>3-Level Training Wheels</strong>
+                          <span>Vision hints → Check-In warnings → Solo play</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>Grounded AI Coach</strong>
+                          <span>Natural-language hints backed by local board facts</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>Chess.com Rehab</strong>
+                          <span>Imports public games &amp; harvests turning points</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>Spaced Repetition</strong>
+                          <span>16 curated multi-move plays + SM-2 mistake deck</span>
+                        </div>
+                      </div>
+                      <div class="fallback-note">Drop fresh capture at: assets/screenshots/playline-home.png</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="media-tabs" role="tablist" aria-label="PlayLine screens">
+                <button class="media-tab is-active" type="button" data-mode="browser" data-url="playline.local / Guided Coach" data-src="assets/screenshots/playline-home.png" data-caption="Guided Coach mode with pre-move blunder guard and Ask Coach drawer">Guided Coach</button>
+                <button class="media-tab" type="button" data-mode="browser" data-url="playline.local / Rehab" data-src="assets/screenshots/playline-rehab.png" data-caption="Chess.com Game Rehab turning real blunders into spaced-repetition drills">Game Rehab</button>
+              </div>
+              <div class="media-caption" data-media-caption>Guided Coach mode with pre-move blunder guard and Ask Coach drawer</div>
+            </div>
+          </article>
+
+          <!-- 4. Local CGT & Portfolio Calculator -->
+          <article class="project-card" data-category="ops">
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag tag-warm">Business &amp; Tax Automation</span>
+                <span class="tag">Python · Pandas · Offline UI</span>
+              </div>
+              <h3>Local CGT &amp; Portfolio Calculator</h3>
+              <p class="project-summary">
+                A 100% offline desktop data app that turns messy multi-broker trading CSVs into an auditable Australian Capital Gains Tax ledger by financial year.
+              </p>
+
+              <div class="story-grid">
+                <div class="story-box">
+                  <span class="story-label">The Problem</span>
+                  <p>Brokers export inconsistent CSV schemas, making FIFO parcel splitting, brokerage adjustments, and 365-day CGT discount checks tedious and error-prone in Excel.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label green">What I Built &amp; Outcome</span>
+                  <p>Built an automated ingestion normalizer, FIFO parcel-matching engine, anomaly flagger for orphaned sells, financial-year summary dashboard, and one-click CSV tax export.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label warm">What I Learned</span>
+                  <p>In financial/admin tools, transparency beats magic—showing the exact matched buy/sell pairs builds user confidence for tax-time sign-off.</p>
+                </div>
+              </div>
+
+              <div class="tech-row">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Pandas</span>
+                <span class="tech-chip">FIFO Engine</span>
+                <span class="tech-chip">AU FY Grouping</span>
+                <span class="tech-chip">Local Desktop App</span>
+              </div>
+            </div>
+
+            <div class="project-media" data-media-group>
+              <div class="media-stage">
+                <div class="device-browser" data-screenshot-frame>
+                  <div class="browser-chrome">
+                    <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                    <span class="chrome-url" data-url-label>Local CGT Engine · Sample Data View</span>
+                  </div>
+                  <div class="browser-body">
+                    <img class="zoomable" data-main-img src="assets/screenshots/cgt-calc.png" alt="Local CGT Calculator showing Financial Year gains summary and FIFO matched ledger">
+                    <div class="media-fallback">
+                      <div class="fallback-title">3-Phase Offline CGT Pipeline</div>
+                      <div class="fallback-grid">
+                        <div class="fallback-tile">
+                          <strong>1. Multi-Broker Ingestion</strong>
+                          <span>Auto-detects broker CSV headers &amp; normalizes columns</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>2. FIFO &amp; 365-Day Engine</strong>
+                          <span>Splits partial parcels, adds brokerage, checks discount</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>3. Anomaly Flagging</strong>
+                          <span>Surfaces orphaned sells &amp; missing buy history cleanly</span>
+                        </div>
+                        <div class="fallback-tile">
+                          <strong>4. Audit Export</strong>
+                          <span>FY summary table + line-by-line matched CSV export</span>
+                        </div>
+                      </div>
+                      <div class="fallback-note">Drop anonymised capture at: assets/screenshots/cgt-calc.png</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="media-caption" data-media-caption>Offline FIFO tax pipeline with sample/anonymised portfolio data</div>
+            </div>
+          </article>
+
+          <!-- 5. Local Smart-Home & EV Privacy Bridge -->
+          <article class="project-card" data-category="iot">
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="tag tag-green">Systems Integration</span>
+                <span class="tag">FastAPI · Matter 1.4 · Kotlin Compose</span>
+              </div>
+              <h3>Local Smart-Home &amp; EV Privacy Bridge</h3>
+              <p class="project-summary">
+                A local-first Python/Node bridge and unified Android app combining offline Matter 1.4 robot vacuum control, smart washer automation, and EV telemetry.
+              </p>
+
+              <div class="story-grid">
+                <div class="story-box">
+                  <span class="story-label">The Problem</span>
+                  <p>Vendor smart-home apps push continuous cloud telemetry, split appliances across clunky apps, and fail silently when third-party APIs sleep or change.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label green">What I Built &amp; Outcome</span>
+                  <p>Built a 24/7 FastAPI + SQLite bridge with router firewall gating, Matter 1.4 sidecar control, SmartHQ laundry presets, and SAIC EV telemetry with 10-minute cooldown protection.</p>
+                </div>
+                <div class="story-box">
+                  <span class="story-label warm">What I Learned</span>
+                  <p>Real-world APIs are messy—graceful fallbacks, hardware-encrypted secret storage, and explicit UI feedback ("command sent vs. acknowledged") prevent user frustration.</p>
+                </div>
+              </div>
+
+              <div class="tech-row">
+                <span class="tech-chip">FastAPI</span>
+                <span class="tech-chip">Matter.js 1.4</span>
+                <span class="tech-chip">Jetpack Compose</span>
+                <span class="tech-chip">SQLite</span>
+                <span class="tech-chip">Pytest + JUnit</span>
+              </div>
+            </div>
+
+            <div class="project-media" data-media-group>
+              <div class="media-stage">
+                <div class="device-phone" data-screenshot-frame>
+                  <img class="zoomable" data-main-img src="assets/screenshots/mg-dashboard.png" alt="MG EV Telemetry and Remote Control Android dashboard">
+                  <div class="media-fallback">
+                    <div class="fallback-title">Home &amp; EV Privacy Bridge</div>
+                    <div class="fallback-note">Drop fresh capture at: assets/screenshots/vacuum-map.png</div>
+                  </div>
+                </div>
+              </div>
+              <div class="media-tabs" role="tablist" aria-label="Smart-home and EV screens">
+                <button class="media-tab is-active" type="button" data-mode="phone" data-src="assets/screenshots/mg-dashboard.png" data-caption="MG EV telemetry dashboard with battery health, range, and tyre PSI">MG EV Dashboard</button>
+                <button class="media-tab" type="button" data-mode="phone" data-src="assets/screenshots/vacuum-map.png" data-caption="Aqua10 local floorplan map &amp; post-clean analytics">Vacuum Floorplan</button>
+              </div>
+              <div class="media-caption" data-media-caption>MG EV telemetry dashboard with battery health, range, and tyre PSI</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="more-builds">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>More Builds &amp; Rapid Experiments</h2>
+            <p class="section-sub">Smaller tools built to test hardware, computer vision, and user experience ideas.</p>
+          </div>
+        </div>
+
+        <div class="mini-grid">
+          <article class="mini-card" data-category="ops iot">
+            <div class="mini-thumb">
+              <img class="zoomable" src="assets/screenshots/runner-workout.png" alt="Stride and Strength Android app showing tempo run metrics and heart rate zones">
+            </div>
+            <div class="mini-body">
+              <span class="tag tag-accent">Android · Garmin FIT SDK</span>
+              <h3>Stride &amp; Strength</h3>
+              <p>Android training companion parsing Garmin FIT files into clean pace graphs, heart-rate zone breakdowns, and structured workout goals.</p>
+              <div class="tech-row">
+                <span class="tech-chip">Kotlin</span>
+                <span class="tech-chip">Garmin FIT SDK</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="mini-card" data-category="ai iot">
+            <div class="mini-thumb">
+              <img class="zoomable" src="assets/screenshots/sketcher-rainbow.png" alt="Smart Sketcher simplified contour output for step-by-step projection drawing">
+            </div>
+            <div class="mini-body">
+              <span class="tag tag-warm">Python · OpenCV</span>
+              <h3>Smart Sketcher Bridge</h3>
+              <p>Desktop app using OpenCV edge detection and contour decomposition to turn photos into step-by-step projected drawing guides for kids.</p>
+              <div class="tech-row">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">OpenCV</span>
+                <span class="tech-chip">Tkinter</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="mini-card" data-category="ai">
+            <div class="mini-thumb">
+              <img class="zoomable" src="assets/screenshots/dahl-scene.jpg" alt="Custom illustrated scene generated for interactive kids adventure slides">
+            </div>
+            <div class="mini-body">
+              <span class="tag tag-green">AI Media &amp; Storytelling</span>
+              <h3>Interactive Kids Adventure Deck</h3>
+              <p>Combined custom AI-generated scenes, animated video clips, and branching PowerPoint zones to build an interactive story experience.</p>
+              <div class="tech-row">
+                <span class="tech-chip">AI Image/Video</span>
+                <span class="tech-chip">Interactive Deck</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-i-build">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>How I Put AI to Work</h2>
+            <p class="section-sub">The repeatable process behind every project above.</p>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="process-num">01 / WORKFLOW FIRST</span>
+            <h3>Start beside the problem</h3>
+            <p>Map what's actually slow, error-prone, or annoying in day-to-day work before touching any code or AI.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num">02 / PROTOTYPE FAST</span>
+            <h3>Build &amp; test early</h3>
+            <p>Use AI tools to get a working version in front of real people quickly, then iterate on what breaks in practice.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num">03 / GUARDRAILS</span>
+            <h3>Verify the critical outputs</h3>
+            <p>Keep math, safety rules, and data formatting deterministic with automated tests so teams can trust the numbers.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num">04 / ADOPTION</span>
+            <h3>Make it easy to trust</h3>
+            <p>Ship clean UIs, clear error states, and simple onboarding—because an unused tool saves zero hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-card">
+        <div>
+          <h2>Jonathan Bracs</h2>
+          <p>Rankin Park, NSW 2287 · Open to Newcastle &amp; Hunter consulting and operations roles.</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:jon.bracs@gmail.com">jon.bracs@gmail.com</a>
+          <a class="btn" href="tel:0422765110">0422 765 110</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Screenshot preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
